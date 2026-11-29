@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "entry": "data/daily/2026-11-28.md",
-  "topic": "API contracts",
-  "reflection": "Which edge case is currently handled only by convention?"
+  "date": "2026-11-29",
+  "entry": "data/daily/2026-11-29.md",
+  "topic": "Idempotency",
+  "reflection": "What can be removed while preserving the required behavior?"
 }
