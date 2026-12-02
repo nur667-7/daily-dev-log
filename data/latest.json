@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "entry": "data/daily/2026-12-01.md",
-  "topic": "Readable errors",
-  "reflection": "Which edge case is currently handled only by convention?"
+  "date": "2026-12-02",
+  "entry": "data/daily/2026-12-02.md",
+  "topic": "Concurrency",
+  "reflection": "What evidence would convince you that the change works in production?"
 }
