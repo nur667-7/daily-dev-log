@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "entry": "data/daily/2026-12-02.md",
-  "topic": "Concurrency",
+  "date": "2026-12-03",
+  "entry": "data/daily/2026-12-03.md",
+  "topic": "Safe migrations",
   "reflection": "What evidence would convince you that the change works in production?"
 }
