@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "entry": "data/daily/2026-12-03.md",
+  "date": "2026-12-04",
+  "entry": "data/daily/2026-12-04.md",
   "topic": "Safe migrations",
   "reflection": "What evidence would convince you that the change works in production?"
 }
