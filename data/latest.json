@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "entry": "data/daily/2026-12-04.md",
-  "topic": "Safe migrations",
-  "reflection": "What evidence would convince you that the change works in production?"
+  "date": "2026-12-05",
+  "entry": "data/daily/2026-12-05.md",
+  "topic": "Dependency direction",
+  "reflection": "Which edge case is currently handled only by convention?"
 }
