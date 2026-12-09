@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "entry": "data/daily/2026-12-08.md",
-  "topic": "API contracts",
-  "reflection": "What evidence would convince you that the change works in production?"
+  "date": "2026-12-09",
+  "entry": "data/daily/2026-12-09.md",
+  "topic": "Caching",
+  "reflection": "What future change would this design make unnecessarily difficult?"
 }
