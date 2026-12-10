@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "entry": "data/daily/2026-12-09.md",
-  "topic": "Caching",
-  "reflection": "What future change would this design make unnecessarily difficult?"
+  "date": "2026-12-10",
+  "entry": "data/daily/2026-12-10.md",
+  "topic": "Small functions",
+  "reflection": "What assumption would be most expensive if it turned out to be false?"
 }
