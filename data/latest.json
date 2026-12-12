@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "entry": "data/daily/2026-12-11.md",
-  "topic": "API contracts",
-  "reflection": "Which part could be made easier to verify with a smaller interface?"
+  "date": "2026-12-12",
+  "entry": "data/daily/2026-12-12.md",
+  "topic": "Idempotency",
+  "reflection": "What assumption would be most expensive if it turned out to be false?"
 }
