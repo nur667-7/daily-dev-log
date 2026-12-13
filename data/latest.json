@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "entry": "data/daily/2026-12-12.md",
-  "topic": "Idempotency",
-  "reflection": "What assumption would be most expensive if it turned out to be false?"
+  "date": "2026-12-13",
+  "entry": "data/daily/2026-12-13.md",
+  "topic": "Observability",
+  "reflection": "What evidence would convince you that the change works in production?"
 }
