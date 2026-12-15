@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "entry": "data/daily/2026-12-14.md",
-  "topic": "Dependency direction",
-  "reflection": "What evidence would convince you that the change works in production?"
+  "date": "2026-12-15",
+  "entry": "data/daily/2026-12-15.md",
+  "topic": "Data invariants",
+  "reflection": "Which part could be made easier to verify with a smaller interface?"
 }
