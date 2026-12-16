@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "entry": "data/daily/2026-12-15.md",
-  "topic": "Data invariants",
-  "reflection": "Which part could be made easier to verify with a smaller interface?"
+  "date": "2026-12-16",
+  "entry": "data/daily/2026-12-16.md",
+  "topic": "Observability",
+  "reflection": "Where is the boundary between a recoverable failure and a fatal one?"
 }
