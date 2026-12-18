@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "entry": "data/daily/2026-12-17.md",
-  "topic": "Small functions",
-  "reflection": "What future change would this design make unnecessarily difficult?"
+  "date": "2026-12-18",
+  "entry": "data/daily/2026-12-18.md",
+  "topic": "Caching",
+  "reflection": "Which part could be made easier to verify with a smaller interface?"
 }
