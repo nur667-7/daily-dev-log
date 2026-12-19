@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "entry": "data/daily/2026-12-18.md",
-  "topic": "Caching",
-  "reflection": "Which part could be made easier to verify with a smaller interface?"
+  "date": "2026-12-19",
+  "entry": "data/daily/2026-12-19.md",
+  "topic": "Idempotency",
+  "reflection": "Where is the boundary between a recoverable failure and a fatal one?"
 }
