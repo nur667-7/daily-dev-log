@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "entry": "data/daily/2026-12-22.md",
-  "topic": "Idempotency",
-  "reflection": "What future change would this design make unnecessarily difficult?"
+  "date": "2026-12-23",
+  "entry": "data/daily/2026-12-23.md",
+  "topic": "Dependency direction",
+  "reflection": "Which part could be made easier to verify with a smaller interface?"
 }
