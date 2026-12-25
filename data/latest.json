@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "entry": "data/daily/2026-12-24.md",
-  "topic": "Observability",
-  "reflection": "What assumption would be most expensive if it turned out to be false?"
+  "date": "2026-12-25",
+  "entry": "data/daily/2026-12-25.md",
+  "topic": "Idempotency",
+  "reflection": "Which edge case is currently handled only by convention?"
 }
