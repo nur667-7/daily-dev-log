@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "entry": "data/daily/2026-12-28.md",
-  "topic": "Small functions",
-  "reflection": "Where is the boundary between a recoverable failure and a fatal one?"
+  "date": "2026-12-29",
+  "entry": "data/daily/2026-12-29.md",
+  "topic": "Observability",
+  "reflection": "Which edge case is currently handled only by convention?"
 }
