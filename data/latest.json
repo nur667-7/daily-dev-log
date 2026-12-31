@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "entry": "data/daily/2026-12-30.md",
-  "topic": "Concurrency",
+  "date": "2026-12-31",
+  "entry": "data/daily/2026-12-31.md",
+  "topic": "Small functions",
   "reflection": "What assumption would be most expensive if it turned out to be false?"
 }
